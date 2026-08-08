@@ -16,9 +16,9 @@
 
   <br>
 
-  <!-- MINIATURA / AVATAR DO VENOM (TAMANHO MÁXIMO / 10X - 1000px) -->
+  <!-- NOVO GIF ATUALIZADO NO TAMANHO GRANDE -->
   <p>
-    <img src="https://i.pinimg.com/originals/53/91/0b/53910b9e4e2794599bb13015b1243327.gif" width="1000px" alt="Venom GIF Thumbnail" style="border-radius: 40px; border: 8px solid #00f0ff; box-shadow: 0 0 70px #00f0ff;" />
+    <img src="https://i.pinimg.com/originals/f4/8f/c9/f48fc94866cb74a03134f0511d9442dc.gif" width="1000px" alt="New GIF Thumbnail" style="border-radius: 40px; border: 8px solid #00f0ff; box-shadow: 0 0 70px #00f0ff;" />
   </p>
 
   <br>
