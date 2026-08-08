@@ -16,9 +16,9 @@
 
   <br>
 
-  <!-- NOVO GIF ATUALIZADO NO TAMANHO GRANDE -->
+  <!-- GIF ATUALIZADO (600px) -->
   <p>
-    <img src="https://i.pinimg.com/originals/f4/8f/c9/f48fc94866cb74a03134f0511d9442dc.gif" width="1000px" alt="New GIF Thumbnail" style="border-radius: 40px; border: 8px solid #00f0ff; box-shadow: 0 0 70px #00f0ff;" />
+    <img src="https://i.pinimg.com/originals/6b/d2/1d/6bd21d6d541c056c5ebc23e6cbfd05eb.gif" width="600px" alt="New GIF Thumbnail" style="border-radius: 40px; border: 6px solid #00f0ff; box-shadow: 0 0 45px #00f0ff;" />
   </p>
 
   <br>
